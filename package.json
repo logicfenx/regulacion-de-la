@@ -1,0 +1,19 @@
+{
+    "name": "@logicfenx/regulacion-de-la",
+    "version": "1.0.0",
+    "description": "Paquete NPM correspondiente a regulacion-de-la",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/logicfenx/regulacion-de-la.git"
+    },
+    "author": "Logicfenx",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://bitcu.co/regulacion-inteligencia-artificial/"
+    },
+    "homepage": "https://bitcu.co/regulacion-inteligencia-artificial/"
+}
